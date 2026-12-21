@@ -3,7 +3,7 @@ title: "OpenUSD の合成の強さ「LIVRPS」を Python で1つずつ確かめ�
 emoji: "🧱"
 type: "tech" # tech: 技術記事 / idea: アイデア
 topics: ["openusd", "usd", "python", "omniverse", "3dcg"]
-published: false
+published: true
 ---
 
 OpenUSD を勉強していると、同じ属性に複数の場所から値が書かれていて「結局どの値が使われるのか」で迷うことがあります。そのときの手がかりになるのが、合成の強さの順番を表す **LIVRPS** です。
