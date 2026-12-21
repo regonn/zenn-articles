@@ -196,8 +196,9 @@ https://openusd.org/release/glossary.html
 
 OpenUSD を基礎から手を動かして学べるように、『OpenUSD実践入門 ― NVIDIA認定資格への最短ルート』という本を Kindle で出しています。LIVRPS は第9章で扱っていて、本では家と通りのシーンを少しずつ組み立てながら、屋根の色がどの合成で決まるかを確かめていきます。ステージの作り方から、レイヤー、参照、バリアント、検証ツール、カスタムスキーマまで、24章で順に進める構成です。Kindle Unlimited でも読めます。
 
-<!-- TODO: 公開前に、下の行を Amazon の書籍ページの URL に置き換える -->
-TODO：ここに Amazon の書籍ページの URL を入れる。
+https://link.amazon/B08gd4eZL
+
+Amazonのアソシエイトとして、適格販売により収入を得ています。
 
 本のサンプルコードは GitHub で公開しています。
 
